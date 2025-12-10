@@ -1,0 +1,18 @@
+class Car {
+    String brand;
+    int year;
+
+    void start() {
+        System.out.println("Car is starting...");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Car c = new Car();   // Object created
+        c.brand = "Toyota";
+        c.year = 2020;
+
+        c.start();
+    }
+}
